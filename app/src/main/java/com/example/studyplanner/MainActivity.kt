@@ -15,9 +15,9 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            StudyplannerTheme  {
+            StudyplannerTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    AddTaskRoute(
+                    StudyPlannerApp(
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
